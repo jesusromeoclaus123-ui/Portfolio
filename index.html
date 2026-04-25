@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Header / Perfil */
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .profile-image {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid white;
+            object-fit: cover;
+            margin-bottom: 20px;
+            background-color: #ddd;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        /* Secciones */
+        .section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .section h2 {
+            color: #667eea;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        /* Información personal */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .info-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .info-item label {
+            font-weight: bold;
+            color: #667eea;
+            font-size: 0.9em;
+        }
+
+        .info-item span {
+            font-size: 1.1em;
+        }
+
+        /* Objetivos */
+        .objectives-list {
+            list-style-position: inside;
+            padding-left: 10px;
+        }
+
+        .objectives-list li {
+            margin-bottom: 10px;
+            padding: 10px;
+            background: #f9f9f9;
+            border-radius: 5px;
+            border-left: 4px solid #667eea;
+        }
+
+        /* Habilidades */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 0.95em;
+            font-weight: 500;
+        }
+
+        /* Proyectos */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            border: 1px solid #eee;
+            border-radius: 10px;
+            padding: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .project-card h3 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .profile-image {
+                width: 140px;
+                height: 140px;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header con imagen de perfil -->
+        <header class="header">
+            <!-- REEMPLAZA 'DSC_6018' CON TU FOTO REAL -->
+            <img src="DSC_6018.jpg" alt="Mi foto de perfil" class="profile-image">
+            <h1>TU NOMBRE COMPLETO</h1>
+            <p class="subtitle">Desarrollador / Estudiante de Tecnología</p>
+        </header>
+
+        <!-- Información Personal -->
+        <section class="section">
+            <h2>Información Personal</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <label>Nombre Completo</label>
+                    <span>Jesus Jose Romeo Claus</span>
+                </div>
+                <div class="info-item">
+                    <label>Edad</label>
+                    <span>19 años</span>
+                </div>
+                <div class="info-item">
+                    <label>Teléfono</label>
+                    <span>(+54)3492-240666</span>
+                </div>
+                <div class="info-item">
+                    <label>Correo Electrónico</label>
+                    <span>jesusromeoclaus123@gmail.com</span>
+                </div>
+                <div class="info-item">
+                    <label>Estudios Anteriores</label>
+                    <span>Secundario: Colegio Gral. San Martín. E.E.S.O. N° 252. </span>
+                </div>
+                <div class="info-item">
+                    <label>Estudios Actuales</label>
+                    <span>Licenciado en producción de videojuegos y entretenimiento digital Universidad Nacional de Rafaela(UNRaf)(cursando)</span>
+                </div>
+                <div class="info-item">
+                    <label>Año Académico</label>
+                    <span>2 año</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Objetivos -->
+        <section class="section">
+            <h2>Mis Objetivos</h2>
+            <ul class="objectives-list">
+                <li>Recibirme - Espero poder recibirme en tiempo comleto</li>
+                <li>Trabajar - Trabajar de algo que me guste y me permita crecer y ganar experiencia</li>
+                <li>Recibirme y trabajar - Recibirme y trabajar en algun lugar relacionado a lo que estudie</li>
+            </ul>
+        </section>
+
+        <!-- Habilidades Técnicas -->
+        <section class="section">
+            <h2>Habilidades Técnicas</h2>
+            <div class="skills-container">
+                <span class="skill-tag">Diseñador de artes 2d</span>
+                <span class="skill-tag">Uso de exel</span>
+                <span class="skill-tag">Conocimiento basico de lenguaje GD script</span>
+                <span class="skill-tag">Ingles basico</span>
+            </div>
+        </section>
+
+        <!-- Proyectos -->
+        <section class="section">
+            <h2>Mis Proyectos</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Videojuego</h3>
+                    <p>Videojuego desarrollado con tres personas para un proyecto de la carrera</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>© 2026 Mi Portafolio Personal</p>
+        </footer>
+    </div>
+</body>
+</html>
